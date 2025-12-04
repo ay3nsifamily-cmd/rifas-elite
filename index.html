@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RIFAS ELITE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>RIFAS ELITE</h1>
+    <nav>
+      <a href="#rifas">Rifa</a>
+      <a href="#pagos">Cuentas de Pago</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- SECCIÓN RIFAS -->
+  <main>
+    <section id="rifas">
+      <div class="rifa-container">
+        <div class="rifa-header">
+          <img src="moto-premio.png" alt="MOTO BERA SBR 2026" />
+          <h3>Premios</h3>
+          <ul class="premios-list">
+            <li>🥇 Premio Mayor: MOTO BERA SBR 2026</li>
+            <li>🥈 Segundo Premio: $500 USD en efectivo</li>
+            <li>🥉 Tercer Premio: $200 USD en efectivo</li>
+          </ul>
+          <p>Precio por boleto: <strong>$5 USD</strong></p>
+        </div>
+        
+        <div class="botones-acciones">
+          <button id="aleatorio">Selecciona número al azar</button>
+        </div>
+
+        <div class="boletos-container" id="boletos"></div>
+        <button id="comprar">Comprar boletos seleccionados</button>
+      </div>
+    </section>
+
+    <!-- MÉTODOS DE PAGO -->
+    <section id="pagos">
+      <h2>Cuentas de Pago</h2>
+
+      <!-- Zelle -->
+      <div class="pago-box">
+        <h3>
+          <img src="zelle-logo.png" alt="Zelle" class="icono-pago" />
+          Zelle
+        </h3>
+        <p><strong>Correo Zelle:</strong> Ayensitibia.123@gmail.com</p>
+        <p><strong>Teléfono:</strong> +1 737-288-3851</p>
+      </div>
+
+      <!-- Sol Peruano -->
+      <div class="pago-box">
+        <h3>
+          <img src="peru-flag.png" alt="Sol Peruano PEN" class="icono-pago" />
+          Sol Peruano (PEN)
+        </h3>
+        <p>Preguntar por la cuenta a transferir</p>
+      </div>
+
+      <!-- Bolívares -->
+      <div class="pago-box">
+        <h3>
+          <img src="venezuela-flag.png" alt="Bolívares VES" class="icono-pago" />
+          Bolívares (VES)
+        </h3>
+        <p>Preguntar por la cuenta a transferir</p>
+      </div>
+
+      <!-- Binance / USDT -->
+      <div class="pago-box">
+        <h3>
+          <img src="binance-logo.png" alt="Binance USDT" class="icono-pago" />
+          Binance (USDT)
+        </h3>
+        <p>Enviar USDT a la cuenta indicada</p>
+      </div>
+
+      <p class="aviso">
+        Después del pago, envía tu comprobante al WhatsApp para validar tus boletos.
+      </p>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>📱 WhatsApp: <a href="https://wa.me/17372883851" target="_blank">Enviar mensaje</a></p>
+      <p>📧 Correo: <strong>RifasElite@gmail.com</strong></p>
+    </section>
+  </main>
+
+  <!-- BOTÓN WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/17372883851" target="_blank" class="whatsapp-float" title="Contáctanos por WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

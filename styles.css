@@ -1,0 +1,222 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #111 0%, #222 50%, #ffd700 100%);
+  color: #fff;
+}
+
+/* HEADER */
+header {
+  background: rgba(0,0,0,0.8);
+  color: #ffd700;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  text-shadow: 2px 2px #000;
+}
+
+header nav {
+  margin-top: 10px;
+}
+
+header nav a {
+  color: #ffd700;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* SECCIONES */
+h2 {
+  text-align: center;
+  margin-top: 40px;
+  color: #ffd700;
+  text-shadow: 1px 1px #000;
+}
+
+.rifa-container {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  margin: 30px auto;
+  max-width: 750px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #ffd700;
+}
+
+.rifa-header img {
+  width: 100%;
+  border-radius: 10px;
+  max-height: 250px;
+  object-fit: contain;
+}
+
+.rifa-header h3, .rifa-header p {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.premios-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 15px 0;
+  color: #ffd700;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+/* BOLETOS VISUALES */
+.boletos-container {
+  display: grid;
+  grid-template-columns: repeat(20, 30px);
+  gap: 5px;
+  justify-content: center;
+  margin: 20px 0;
+  max-width: 700px;
+  user-select: none;
+}
+
+.boleto {
+  width: 30px;
+  height: 30px;
+  background: #f1f1f1;
+  border: 1px solid #ccc;
+  text-align: center;
+  line-height: 30px;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  color: #000;
+  position: relative;
+}
+
+.boleto.vendido {
+  background: #666;
+  cursor: not-allowed;
+  color: #ccc;
+  text-decoration: line-through;
+}
+
+.boleto.seleccionado {
+  background: #ffd700;
+  font-weight: bold;
+  color: #111;
+}
+
+/* BOTÓN */
+button {
+  background: #ffd700;
+  color: #111;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  margin-bottom: 15px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #e6c200;
+}
+
+/* Botón flotante WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  background: #128c4a;
+}
+
+.whatsapp-float img {
+  width: 35px;
+  height: 35px;
+}
+
+/* Botón Seleccionar al azar */
+.botones-acciones {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.botones-acciones button {
+  background: #ffd700;
+  color: #111;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.botones-acciones button:hover {
+  background: #e6c200;
+}
+
+/* CAJAS DE PAGO */
+.pago-box {
+  background: rgba(0, 0, 0, 0.7);
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 15px #ffd700;
+}
+
+.pago-box h3 {
+  margin: 0;
+  color: #ffd700;
+}
+
+/* ICONOS DE PAGO */
+.icono-pago {
+  width: 25px;
+  height: 25px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* CONTACTO */
+#contacto {
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+#contacto a {
+  color: #ffd700;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.aviso {
+  text-align: center;
+  font-style: italic;
+  margin-top: 20px;
+  color: #fff;
+}
